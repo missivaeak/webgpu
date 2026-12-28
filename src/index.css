@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: monospace;
+}
+
+body {
+  background-color: #3a1b59;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 1024px;
+  overflow: visible;
+  margin: 0 auto;
+}
+
+header,
+footer {
+  flex: 1;
+  padding: 0 20px;
+}
+
+header {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+
+  h1 {
+    color: #73b431;
+    font-size: 4rem;
+    text-align: end;
+    text-shadow: 0 0 5px #fff7;
+  }
+}
+
+footer {
+  margin-top: 20px;
+
+  a,
+  a:visited,
+  a:focus {
+    font-size: 2rem;
+    color: #73b431;
+    text-shadow: 0 0 5px #fff3;
+  }
+}
+
+main {
+  display: flex;
+  flex-flow: column nowrap;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  outline: 5px solid #222;
+  border-radius: 40px;
+  box-shadow: 0 0 30px #111;
+  position: relative;
+  background: linear-gradient(60deg, #ccc 30%, #8a8a8a 100%);
+
+  &:after {
+    content: "";
+    border-radius: 40px;
+    box-shadow: inset 0 0 10px #111, inset 0 0 20px #111;
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+}
+
+canvas {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+}
+
+main,
+canvas {
+  width: 100%;
+  max-width: 1024;
+  aspect-ratio: 4 / 3;
+}
+
+.ui-button {
+  position: absolute;
+  z-index: 1;
+  background-color: #a1a1a1;
+  border: 2px solid #555;
+  border-radius: 5px;
+  box-shadow: inset -2px 2px 2px #fff3, inset 2px -2px 2px #0003;
+  font-weight: 800;
+  text-shadow: 1px -1px 2px #fff;
+  overflow: hidden;
+}
+
+#ui-w {
+  bottom: 11.5%;
+  left: 9.5%;
+  width: 6%;
+  aspect-ratio: 6 / 6;
+}
+
+#ui-a {
+  bottom: 3%;
+  left: 3%;
+  width: 6%;
+  aspect-ratio: 6 / 6;
+}
+
+#ui-s {
+  bottom: 3%;
+  left: 9.5%;
+  width: 6%;
+  aspect-ratio: 6 / 6;
+}
+
+#ui-d {
+  bottom: 3%;
+  left: 16%;
+  width: 6%;
+  aspect-ratio: 6 / 6;
+}
+
+#ui-c {
+  bottom: 3%;
+  left: 25%;
+  width: 6%;
+  aspect-ratio: 6 / 6;
+}
+
+#ui-up,
+#ui-left,
+#ui-down,
+#ui-right {
+  font-size: 1.3em;
+  line-height: 1;
+}
+
+#ui-space {
+  bottom: 3%;
+  width: 40%;
+  left: 34.75%;
+  aspect-ratio: 40 / 6;
+  font-size: 1.8em;
+  line-height: 1;
+}
+
+#ui-up {
+  width: 6%;
+  aspect-ratio: 6 / 6;
+  bottom: 11.5%;
+  left: 84%;
+}
+
+#ui-left {
+  width: 6%;
+  aspect-ratio: 6 / 6;
+  bottom: 3%;
+  left: 77.5%;
+}
+
+#ui-down {
+  width: 6%;
+  aspect-ratio: 6 / 6;
+  bottom: 3%;
+  left: 84%;
+}
+
+#ui-right {
+  width: 6%;
+  aspect-ratio: 6 / 6;
+  bottom: 3%;
+  left: 90.5%;
+}
+
+#debugger {
+  position: absolute;
+  top: 3%;
+  left: 3%;
+}
+
+#debugger,
+#debugger *:not(summary) {
+  display: flex;
+  flex-flow: column nowrap;
+
+  & .checkbox-div {
+    flex-flow: row nowrap;
+    gap: 7px;
+  }
+}
+
+details > * {
+  margin-top: 5px;
+}
