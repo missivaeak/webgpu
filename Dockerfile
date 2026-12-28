@@ -7,4 +7,4 @@ RUN npm run build
 
 FROM nginxinc/nginx-unprivileged:stable-alpine
 COPY --from=build /app/dist/ /usr/share/nginx/html/
-EXPOSE 8081
+EXPOSE 8080
